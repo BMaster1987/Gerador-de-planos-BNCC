@@ -447,19 +447,7 @@ Antes de entregar o plano final:
 
 ---
 
-## 21. Licença
-
-Defina aqui a licença do projeto antes de publicar no GitHub.
-
-Sugestões comuns:
-
-- MIT, para permitir uso e modificação com poucas restrições;
-- GPL, para exigir que versões modificadas também sejam abertas;
-- uso privado/institucional, caso o projeto seja restrito à escola ou rede.
-
----
-
-## 22. Autor
+## 21. Autor
 
 Projeto desenvolvido para apoiar a elaboração de planos de aula bimestrais e anuais com base na BNCC e em organizadores curriculares complementares.
 
